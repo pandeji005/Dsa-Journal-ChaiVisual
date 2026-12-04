@@ -5,6 +5,6 @@ class Solution {
         char[] ch1 = t.toCharArray();
         Arrays.sort(ch);
         Arrays.sort(ch1);
-        return(Arrays.equals(ch,ch1));
+        return Arrays.equals(ch,ch1);
     }
 }
