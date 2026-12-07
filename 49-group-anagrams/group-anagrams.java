@@ -1,13 +1,12 @@
 class Solution {
     public List<List<String>> groupAnagrams(String[] strs) {
-        HashMap<String,ArrayList<String>> hash = new HashMap<>();
+        HashMap<String , ArrayList<String>> hash = new HashMap<>();
         for(String s : strs){
             char[] ch = s.toCharArray();
             Arrays.sort(ch);
-            String x = new String(ch); //sorted string Ex : aet; 
-            //each sorted string has a list associated with unsorted string;
-            if(!hash.containsKey(x)) hash.put(x,new ArrayList<>());
-            hash.get(x).add(s);
+            String s1 = new String(ch);
+            if(!hash.containsKey(s1)) hash.put(s1,new ArrayList<>());
+            hash.get(s1).add(s);
         }
         return new ArrayList<>(hash.values());
     }
