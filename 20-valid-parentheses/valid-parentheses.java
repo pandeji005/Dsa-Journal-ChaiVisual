@@ -7,9 +7,7 @@ class Solution {
             else{
                 if(res.isEmpty()) return false;
                 char top = res.pop();
-                if(c==')' && top!='(') return false;
-                if(c==']' && top!='[') return false;
-                if(c=='}' && top!='{') return false;
+                if(c==')' && top!='(' || c==']' && top!='[' || c=='}' && top!='{') return false;
 
             }
         }
